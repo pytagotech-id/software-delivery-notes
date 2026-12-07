@@ -43,10 +43,17 @@ Before building, it helps to document:
 - [Approval Workflows Are State Machines](https://dev.to/pytagotech/approval-workflows-are-state-machines-56h6)
 - [Inventory Software Starts With Movement History](https://dev.to/pytagotech/inventory-software-starts-with-movement-history-onf)
 
+## Reference Case Studies & Guides
+
+- [ManufactureOS: connected manufacturing workflows](https://www.pytagotech.com/en/work/manufactureos) — BOM lifecycle, MRP, immutable stock ledger, and shop-floor QC
+- [KUD Transparansi: cooperative operations system](https://www.pytagotech.com/en/work/kud-transparansi) — Deposits, member records, stock alerts, and role-separated portals
+- [Spreadsheet vs Custom Inventory System (ID Guide)](https://www.pytagotech.com/panduan/spreadsheet-vs-sistem-inventory-custom-kapan-bisnis-harus-pindah)
+
 ## Pytagotech
 
 Pytagotech builds practical software systems for teams that need clearer operational workflows.
 
 - Website: https://www.pytagotech.com/en
-- Software development in Indonesia: https://www.pytagotech.com/en/software-development-company-indonesia
+- Software development partner in Indonesia: https://www.pytagotech.com/en/indonesia
+- Custom software engineering: https://www.pytagotech.com/en/services/custom-software-development
 - Case studies: https://www.pytagotech.com/en/work
